@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prod-1",
+    "title": "Lillie's Clefairy ex — 280/217",
+    "subtitle": "ME: Ascended Heroes (ASC)",
+    "image": "../../assets/images/landing page/image 3.png",
+    "price": 49.00,
+    "marketPrice": 57.00,
+    "cardType": "singles",
+    "rarity": "ultra-rare",
+    "condition": "near-mint",
+    "stock": "in-stock",
+    "category": "Pokémon",
+    "requirements": [
+      { "label": "Card Number / Rarity", "value": "280/217 · Ultra Rare" },
+      { "label": "Card Type", "value": "Singles" },
+      { "label": "HP", "value": "130 HP" },
+      { "label": "Weakness / Resistance", "value": "Metal ×2 / None" },
+      { "label": "Retreat Cost", "value": "1 Energy" }
+    ]
+  },
+  {
+    "id": "prod-2",
+    "title": "Zekrom ex — 230/197",
+    "subtitle": "ME: Voltage Burst (VLB)",
+    "image": "../../assets/images/landing page/image 2.png",
+    "price": 38.50,
+    "marketPrice": 45.00,
+    "cardType": "singles",
+    "rarity": "rare",
+    "condition": "mint",
+    "stock": "in-stock",
+    "category": "Pokémon",
+    "requirements": [
+      { "label": "Card Number / Rarity", "value": "230/197 · Rare" },
+      { "label": "Card Type", "value": "Singles" },
+      { "label": "HP", "value": "220 HP" },
+      { "label": "Weakness / Resistance", "value": "Fighting ×2 / None" },
+      { "label": "Retreat Cost", "value": "2 Energy" }
+    ]
+  },
+  {
+    "id": "prod-3",
+    "title": "Rayquaza VMAX — 218/203",
+    "subtitle": "ME: Live Wire (LWR)",
+    "image": "",
+    "price": 72.00,
+    "marketPrice": 89.00,
+    "cardType": "singles",
+    "rarity": "secret-rare",
+    "condition": "mint",
+    "stock": "sold-out",
+    "category": "Pokémon",
+    "requirements": [
+      { "label": "Card Number / Rarity", "value": "218/203 · Secret Rare" },
+      { "label": "Card Type", "value": "Singles" },
+      { "label": "HP", "value": "320 HP" },
+      { "label": "Weakness / Resistance", "value": "Fairy ×2 / None" },
+      { "label": "Retreat Cost", "value": "3 Energy" }
+    ]
+  },
+  {
+    "id": "prod-4",
+    "title": "Shining Legends — Booster Box",
+    "subtitle": "Sealed Product",
+    "image": "",
+    "price": 145.00,
+    "marketPrice": 160.00,
+    "cardType": "sealed",
+    "rarity": "common",
+    "condition": "mint",
+    "stock": "in-stock",
+    "category": "Pokémon",
+    "requirements": [
+      { "label": "Contents", "value": "36 booster packs" },
+      { "label": "Card Type", "value": "Sealed Product" },
+      { "label": "Release", "value": "June 2026" },
+      { "label": "Language", "value": "English" },
+      { "label": "Condition", "value": "Factory Sealed" }
+    ]
+  }
+]
