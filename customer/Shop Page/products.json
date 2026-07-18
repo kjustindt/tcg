@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prod-1",
+    "title": "Lillie's Clefairy ex \u2014 280/217",
+    "subtitle": "ME: Ascended Heroes (ASC)",
+    "description": "",
+    "image": "../../assets/images/landing page/image 3.png",
+    "price": 49.0,
+    "marketPrice": 57.0,
+    "cardType": "singles",
+    "rarity": "ultra-rare",
+    "condition": "near-mint",
+    "stock": "3",
+    "category": "Pok\u00e9mon",
+    "requirements": [
+      {
+        "label": "Card Number / Rarity",
+        "value": "094/088 / Illustration Rare"
+      },
+      {
+        "label": "Card Type / HP / Stage",
+        "value": "Psychic / 70 / Basic"
+      },
+      {
+        "label": "Attack 1",
+        "value": "[P] Follow Me <br> Switch in 1 of your opponent's Benched Pokémon to the Active Spot."
+      },
+      {
+        "label": "Attack 2",
+        "value": "[PP] Flop (30)"
+      },
+      {
+        "label": "Weakness / Resistance",
+        "value": "Mx2 / "
+      },
+      {
+        "label": "Retreat Cost",
+        "value": "1 Energy"
+      }
+    ]
+  },
+  {
+    "id": "prod-2",
+    "category": "Pok\u00e9mon",
+    "title": "Rayquaza VMAX (Alternate Art Secret)",
+    "cardType": "singles",
+    "subtitle": "SWSH07: Evolving Skies",
+    "description": "",
+    "rarity": "secret-rare",
+    "condition": "mint", 
+    "price": 6767.67,
+    "marketPrice": 1224.43,
+    "stock": "1",
+    "image": "../../assets/images/landing page/image 4.png", 
+    "requirements": [
+      {
+        "label": "Card Number / Rarity",
+        "value": "218/203 / Secret Rare"
+      },
+      {
+        "label": "Card Type / HP / Stage",
+        "value": "Dragon / 320 / VMAX"
+      },
+      {
+        "label": "Card Text:  Ability — Azure Pulse",
+        "value": "Once during your turn, you may discard your hand and draw 3 cards."
+      },
+      {
+        "label": "Attack 1",
+        "value": "[RL] Max Burst (20+) <br> You may discard any amount of basic Fire Energy or basic Lightning Energy from this Pokemon. This attack does 80 more damage for each card you discarded in this way."
+      },
+      {
+        "label": "Weakness / Resistance",
+        "value": "None / None "
+      },
+      {
+        "label": "Retreat Cost",
+        "value": "2 Energy"
+      }
+    ]
+  }
+]
